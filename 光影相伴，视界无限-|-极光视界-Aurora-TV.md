@@ -9,7 +9,7 @@
 1. [安装与首次配置](https://github.com/heavenke/AuroraTV-Public/wiki/%E5%AE%89%E8%A3%85%E4%B8%8E%E9%A6%96%E6%AC%A1%E9%85%8D%E7%BD%AE)：下载安装包，按设备完成向导；电视可以配对手机，方便输入。
 2. [直播节目单与台标](https://github.com/heavenke/AuroraTV-Public/wiki/%E7%9B%B4%E6%92%AD%E8%8A%82%E7%9B%AE%E5%8D%95%E4%B8%8E%E5%8F%B0%E6%A0%87)：添加 M3U/TXT，设置节目单和频道图标。
 3. [点播与分类管理](https://github.com/heavenke/AuroraTV-Public/wiki/%E7%82%B9%E6%92%AD%E4%B8%8E%E5%88%86%E7%B1%BB%E7%AE%A1%E7%90%86)：接入飞牛影视、Emby、Jellyfin、TVBox，选择首页分类并排序。
-4. [播放与三端操作](https://github.com/heavenke/AuroraTV-Public/wiki/%E6%92%AD%E6%94%BE%E4%B8%8E%E4%B8%89%E7%AB%AF%E6%93%8D%E4%BD%9C)：了解三种播放引擎、季集、字幕、音轨、遥控和触屏手势。
+4. [播放与三端操作](https://github.com/heavenke/AuroraTV-Public/wiki/%E6%92%AD%E6%94%BE%E4%B8%8E%E4%B8%89%E7%AB%AF%E6%93%8D%E4%BD%9C)：了解MPV 单引擎、解码与渲染设置、季集、字幕、音轨、遥控和触屏手势。
 5. [设置日志与更新](https://github.com/heavenke/AuroraTV-Public/wiki/%E8%AE%BE%E7%BD%AE%E6%97%A5%E5%BF%97%E4%B8%8E%E6%9B%B4%E6%96%B0)：调整日常设置，导出或分享日志，处理在线更新。
 6. [常见问题](https://github.com/heavenke/AuroraTV-Public/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)：按现象排查连接、节目单、封面和播放问题。
 
@@ -36,7 +36,8 @@
 | --- | --- |
 | 配置管理 / 配置中心 | 添加直播订阅与点播来源，管理已有来源，设置节目单和台标 |
 | 分类管理 | 决定哪些点播媒体库显示在首页，并调整名字和顺序 |
-| 解码设置 | 播放引擎、解码及与播放有关的显示和操作偏好 |
+| 点播设置 | 自动全屏与智能拦截广告 |
+| 解码设置 | 默认解码方式、渲染方式及播放显示偏好 |
 
 “分类管理”移除的是首页展示；真正删除某个来源，需要到配置管理中操作。
 
