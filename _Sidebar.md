@@ -1,5 +1,6 @@
 **极光聚合使用教程**
 
+- [关于极光聚合](https://github.com/heavenke/Aurix/wiki/%E6%9E%81%E5%85%89%E8%81%9A%E5%90%88-Aurix)
 - [教程首页](https://github.com/heavenke/Aurix/wiki)
 - [安装与首次配置](https://github.com/heavenke/Aurix/wiki/%E5%AE%89%E8%A3%85%E4%B8%8E%E9%A6%96%E6%AC%A1%E9%85%8D%E7%BD%AE)
 - [直播节目单与台标](https://github.com/heavenke/Aurix/wiki/%E7%9B%B4%E6%92%AD%E8%8A%82%E7%9B%AE%E5%8D%95%E4%B8%8E%E5%8F%B0%E6%A0%87)
