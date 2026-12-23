@@ -1,17 +1,17 @@
-# 极光视界使用教程
+# 极光聚合使用教程
 
-欢迎使用极光视界 Aurora TV。本指南带你从安装、添加自己的媒体来源开始，逐步了解直播、媒体库、播放与日常设置。
+欢迎使用极光聚合 Aurix。本指南带你从安装、添加自己的媒体来源开始，逐步了解直播、媒体库、播放与日常设置。
 
-极光视界提供媒体管理和解码播放功能，观看内容来自你自行添加的来源。观看内容需要至少一个直播订阅或点播来源；暂时没有来源时，也可以跳过配置进入空首页。
+极光聚合提供媒体管理和解码播放功能，观看内容来自你自行添加的来源。观看内容需要至少一个直播订阅或点播来源；暂时没有来源时，也可以跳过配置进入空首页。
 
 ## 第一次使用，从这里开始
 
-1. [安装与首次配置](https://github.com/heavenke/AuroraTV-Public/wiki/%E5%AE%89%E8%A3%85%E4%B8%8E%E9%A6%96%E6%AC%A1%E9%85%8D%E7%BD%AE)：下载安装包，按设备完成向导；电视可以配对手机，方便输入。
-2. [直播节目单与台标](https://github.com/heavenke/AuroraTV-Public/wiki/%E7%9B%B4%E6%92%AD%E8%8A%82%E7%9B%AE%E5%8D%95%E4%B8%8E%E5%8F%B0%E6%A0%87)：添加 M3U/TXT，设置节目单和频道图标。
-3. [点播与分类管理](https://github.com/heavenke/AuroraTV-Public/wiki/%E7%82%B9%E6%92%AD%E4%B8%8E%E5%88%86%E7%B1%BB%E7%AE%A1%E7%90%86)：接入飞牛影视、Emby、Jellyfin、TVBox，选择首页分类并排序。
-4. [播放与三端操作](https://github.com/heavenke/AuroraTV-Public/wiki/%E6%92%AD%E6%94%BE%E4%B8%8E%E4%B8%89%E7%AB%AF%E6%93%8D%E4%BD%9C)：了解MPV 单引擎、解码与渲染设置、季集、字幕、音轨、遥控和触屏手势。
-5. [设置日志与更新](https://github.com/heavenke/AuroraTV-Public/wiki/%E8%AE%BE%E7%BD%AE%E6%97%A5%E5%BF%97%E4%B8%8E%E6%9B%B4%E6%96%B0)：调整日常设置，导出或分享日志，处理在线更新。
-6. [常见问题](https://github.com/heavenke/AuroraTV-Public/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)：按现象排查连接、节目单、封面和播放问题。
+1. [安装与首次配置](https://github.com/heavenke/Aurix/wiki/%E5%AE%89%E8%A3%85%E4%B8%8E%E9%A6%96%E6%AC%A1%E9%85%8D%E7%BD%AE)：下载安装包，按设备完成向导；电视可以配对手机，方便输入。
+2. [直播节目单与台标](https://github.com/heavenke/Aurix/wiki/%E7%9B%B4%E6%92%AD%E8%8A%82%E7%9B%AE%E5%8D%95%E4%B8%8E%E5%8F%B0%E6%A0%87)：添加 M3U/TXT，设置节目单和频道图标。
+3. [点播与分类管理](https://github.com/heavenke/Aurix/wiki/%E7%82%B9%E6%92%AD%E4%B8%8E%E5%88%86%E7%B1%BB%E7%AE%A1%E7%90%86)：接入飞牛影视、Emby、Jellyfin、TVBox，选择首页分类并排序。
+4. [播放与三端操作](https://github.com/heavenke/Aurix/wiki/%E6%92%AD%E6%94%BE%E4%B8%8E%E4%B8%89%E7%AB%AF%E6%93%8D%E4%BD%9C)：了解MPV 单引擎、解码与渲染设置、季集、字幕、音轨、遥控和触屏手势。
+5. [设置日志与更新](https://github.com/heavenke/Aurix/wiki/%E8%AE%BE%E7%BD%AE%E6%97%A5%E5%BF%97%E4%B8%8E%E6%9B%B4%E6%96%B0)：调整日常设置，导出或分享日志，处理在线更新。
+6. [常见问题](https://github.com/heavenke/Aurix/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)：按现象排查连接、节目单、封面和播放问题。
 
 ## 按你的设备选择入口
 
@@ -28,7 +28,7 @@
 - **只看媒体库**：跳过直播、节目单和台标 → 添加点播来源 → 选择首页分类 → 进入首页。
 - **直播与媒体库一起使用**：依次填写需要的项目，可添加多个来源，再安排首页分类。
 
-暂时没有来源时，可以跳过各项配置，最后点击“进入极光视界”。以后从设置补充即可。完成页之前退出向导，下次启动仍会回到向导。
+暂时没有来源时，可以跳过各项配置，最后点击“进入极光聚合”。以后从设置补充即可。完成页之前退出向导，下次启动仍会回到向导。
 
 ## 先分清三个位置
 
@@ -41,4 +41,4 @@
 
 “分类管理”移除的是首页展示；真正删除某个来源，需要到配置管理中操作。
 
-[官方网站](https://aurora-tv.com/) · [下载应用](https://github.com/heavenke/AuroraTV-Public/releases/latest) · [项目主页](https://github.com/heavenke/AuroraTV-Public)
+[官方网站](https://aurora-tv.com/) · [下载应用](https://github.com/heavenke/Aurix/releases/latest) · [项目主页](https://github.com/heavenke/Aurix)
